@@ -4,13 +4,13 @@ public:
 
         int n = nums.size();
 
-        int maxsum = INT_MIN;
-        int minsum = INT_MAX;
-
-        int mincurr = 0;
         int maxcurr = 0;
+        int maxsum = 0;
+        int mincurr = 0;
+        int minsum = 0;
 
         for (int i = 0; i < n; i++) {
+
             maxcurr = max(nums[i],maxcurr + nums[i]);
             maxsum = max(maxsum,maxcurr);
 
